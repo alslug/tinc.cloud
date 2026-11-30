@@ -1,0 +1,3 @@
+#!/bin/bash
+
+cd /etc/tinc/tinc_cloud/ && grep -hir subnet hosts/* | sed "s/Subnet = //" | sed "s/\/128//"
